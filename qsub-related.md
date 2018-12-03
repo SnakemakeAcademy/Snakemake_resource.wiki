@@ -1,3 +1,9 @@
+## How to load modules in the `snakemake` file
+
+```
+
+```
+
 ## How to redirect e and o files
 
 ### Direct to a folder 

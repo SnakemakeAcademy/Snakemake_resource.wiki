@@ -1,6 +1,18 @@
 ## How to load modules in the `snakemake` file
 
+config.yaml
 ```
+shell_prefix: ["module load yyy", "module load xxx"]
+
+```
+
+Snakemake file
+```
+import socket
+if "cluster" in socket.gethostname():
+    cmd="; ".join(config["shell_prefix"])
+    print("Module to load:\n" + cmd)
+    shell.prefix(cmd)
 
 ```
 
